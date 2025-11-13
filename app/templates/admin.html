@@ -1,0 +1,20 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+
+	<h1>Page Admin</h1>
+
+	<h2>Users</h2>
+
+	<table>
+	{% for user in data %}
+		<tr>
+		{% for k,v in user.__dict__.items() %}
+			<td>{{k}}</td>
+			<td>{{v}}</td>
+		{% endfor %}
+		</tr>
+	{% endfor %}
+	</table>
+
+{% endblock %}

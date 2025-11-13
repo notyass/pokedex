@@ -1,0 +1,28 @@
+DROP TABLE IF EXISTS pokemons;
+
+CREATE TABLE pokemons (
+    Number INTEGER PRIMARY KEY AUTOINCREMENT,
+    Created TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    Name TEXT NOT NULL,
+    Type_1 TEXT NOT NULL,
+    Type_2 TEXT,
+    Total INTEGER NOT NULL,
+    HP INTEGER NOT NULL,
+    Attack INTEGER NOT NULL,
+    Defense INTEGER NOT NULL,
+    Sp_Atk INTEGER NOT NULL,
+    Sp_Def INTEGER NOT NULL,
+    Speed INTEGER NOT NULL,
+    Generation INTEGER NOT NULL,
+    isLegendary INTEGER NOT NULL,
+    Color TEXT NOT NULL,
+    hasGender INTEGER NOT NULL,
+    Pr_Male REAL,
+    Egg_Group_1 TEXT NOT NULL,
+    Egg_Group_2 TEXT,
+    hasMegaEvolution INTEGER NOT NULL,
+    Height_m REAL NOT NULL,
+    Weight_kg REAL NOT NULL,
+    Catch_Rate INTEGER NOT NULL,
+    Body_Style TEXT NOT NULL
+);
